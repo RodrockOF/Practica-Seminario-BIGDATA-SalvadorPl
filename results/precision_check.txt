@@ -1,0 +1,17 @@
+Pruebas del script de clasificación (scripts/classify_reviews.py)
+GPU: NVIDIA GeForce RTX 4050 Laptop GPU | modelo: nlptown/bert-base-multilingual-uncased-sentiment@8f6f4e3
+
+1) Precisión numérica fp16 frente a fp32
+   Comando: uv run scripts/classify_reviews.py --check-precision 20000
+   fp16 vs fp32 sobre 20.000 reseñas al azar (semilla 42): 6 predicciones distintas (0.030 %)
+
+2) Prueba rápida antes de la ejecución completa
+   Comando: uv run scripts/classify_reviews.py --limit 5000
+   Prueba: 5.000 reseñas al azar en 5 s (1064/s). Aciertos exactos: 50.9%.
+   (Ejecución completa sobre 1.200.000 reseñas: 50,49 % exacto, results/11_acierto_por_idioma.csv)
+
+Versión anterior, DESCARTADA (ver report.md, «Errores de la IA»):
+   Las dos pruebas usaban las PRIMERAS N filas. El fichero está ordenado por idioma y estrellas,
+   así que eran todas reseñas alemanas de 1 estrella:
+   --limit 5000 -> 71.5% exacto (en vez de ~51 %)
+   --check-precision 20000 -> 7 distintas (0.035 %)

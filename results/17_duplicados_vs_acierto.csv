@@ -1,0 +1,19 @@
+idioma,tipo_texto,resenas,pct_exacto
+de,1: texto unico,198687,59.46
+de,2: repetido - mismas estrellas,501,66.87
+de,3: repetido - estrellas distintas,812,50.0
+en,1: texto unico,199116,57.74
+en,2: repetido - mismas estrellas,374,83.69
+en,3: repetido - estrellas distintas,510,49.41
+es,1: texto unico,197517,56.08
+es,2: repetido - mismas estrellas,829,68.28
+es,3: repetido - estrellas distintas,1654,48.13
+fr,1: texto unico,197632,56.6
+fr,2: repetido - mismas estrellas,731,70.04
+fr,3: repetido - estrellas distintas,1637,48.99
+ja,1: texto unico,199604,35.16
+ja,2: repetido - mismas estrellas,365,27.95
+ja,3: repetido - estrellas distintas,31,25.81
+zh,1: texto unico,194343,37.56
+zh,2: repetido - mismas estrellas,4411,54.93
+zh,3: repetido - estrellas distintas,1246,35.87

@@ -1,0 +1,8 @@
+idioma,resenas,resenas_texto_repetido,textos_repetidos,resenas_texto_con_estrellas_distintas,pct_texto_repetido,max_copias_mismo_texto
+de,200000,1313,454,812,0.66,35
+en,200000,884,310,510,0.44,29
+es,200000,2483,747,1654,1.24,106
+fr,200000,2368,640,1637,1.18,137
+ja,200000,396,193,31,0.2,4
+zh,200000,5657,1917,1246,2.83,198
+TOTAL,1200000,13101,4261,5890,1.09,198

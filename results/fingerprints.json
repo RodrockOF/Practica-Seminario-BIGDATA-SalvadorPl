@@ -1,0 +1,17 @@
+{
+  "00_perfil_base": "86a09b75fb52a13b",
+  "01_reparto_idioma_estrella": "f2fd9e953076e1c7",
+  "02_textos_duplicados": "9c3692cec2d7a24e",
+  "03_categorias_por_idioma": "45163097d4ed7307",
+  "04_categoria_por_estrella": "89409d8bd00bd9b5",
+  "10_cobertura_predicciones": "2b25c716cd160e74",
+  "11_acierto_por_idioma": "f3a0de4b8cbdea2a",
+  "12_matriz_confusion": "c28bc36896ba9b50",
+  "13_acierto_por_estrella": "1733f9d379a660a5",
+  "14_acierto_por_longitud": "ebb4e80c5d700f98",
+  "15_acierto_por_categoria": "7385c2b233a447bd",
+  "16_calibracion_confianza": "7bfb4d89766589be",
+  "17_duplicados_vs_acierto": "670815466d59240a",
+  "18_cuadre_totales": "b6b28e23032f488a",
+  "19_ejemplos_errores_graves": "a030de87f3d03436"
+}

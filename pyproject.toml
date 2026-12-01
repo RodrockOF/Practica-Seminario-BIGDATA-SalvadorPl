@@ -1,0 +1,32 @@
+[project]
+name = "analisis-resenas-amazon-multilingue"
+version = "1.0.0"
+description = "¿Entiende igual de bien una IA las reseñas de Amazon en 6 idiomas? Análisis reproducible con DuckDB y un modelo de Hugging Face."
+readme = "README.md"
+# Same Python for everyone; uv downloads it if missing.
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    # Must match the DuckDB version pinned by mcp-server-motherduck 1.1.0:
+    # a database written by a newer DuckDB cannot be opened by the MCP server.
+    "duckdb==1.5.6",
+    "pandas>=2.2",
+    "pyarrow>=18",
+    "huggingface-hub>=0.34",
+    "transformers>=4.46",
+    "torch>=2.5",
+    "tqdm>=4.66",
+]
+
+[tool.uv]
+package = false
+
+# Windows and Linux: PyTorch build with CUDA, so the full classification (1,2 M reviews)
+# runs on an NVIDIA GPU. The same wheel also runs on CPU when there is no GPU (much slower).
+# macOS has no CUDA build: it uses the default PyPI wheel.
+[tool.uv.sources]
+torch = [{ index = "pytorch-cu128", marker = "sys_platform != 'darwin'" }]
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
